@@ -61,6 +61,8 @@ st.image("bindis.png",output_format="PNG")
 
 
 st.subheader("Binomial Distribution-4 Conditions")
+st.markdown(":red[Binomial Visualized Using Choice in Python]")
+st.page_link("https://binomialformuladerivationapp-achrkiiqc3edxthcrgnmx6.streamlit.app/", label="Binomial Visualized", icon="🌎")
 st.text("4 Conditions to meet")
 st.image("4conditions.png",output_format="PNG")
 st.text("Matrix Illustration")
