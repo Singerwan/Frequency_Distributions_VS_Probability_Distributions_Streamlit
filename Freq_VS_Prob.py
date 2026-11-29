@@ -61,10 +61,16 @@ st.image("bindis.png",output_format="PNG")
 
 
 st.subheader("Binomial Distribution-4 Conditions")
+st.text("4 Conditions to meet")
 st.image("4conditions.png",output_format="PNG")
+st.text("Matrix Illustration")
 st.image("PascalTri.png",output_format="PNG")
+st.text("Matrix Check-Cross 2 out of 5 Illustration")
+st.image("pasc1.png.png",output_format="PNG")
+st.text("Formula Derivation- 5c3=4c2+4c3")
 st.image("Pasc-two.png",output_format="PNG")
 st.image("pasc-3.png",output_format="PNG")
+
 
 
 st.subheader("Uniform Distribution")
