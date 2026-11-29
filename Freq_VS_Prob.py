@@ -63,6 +63,9 @@ st.image("bindis.png",output_format="PNG")
 st.subheader("Binomial Distribution-4 Conditions")
 st.image("4conditions.png",output_format="PNG")
 st.image("PascalTri.png",output_format="PNG")
+st.image("Pasc-two.png",output_format="PNG")
+st.image("pasc-3.png",output_format="PNG")
+
 
 st.subheader("Uniform Distribution")
 st.image("uniform.png",output_format="PNG")
